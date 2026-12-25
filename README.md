@@ -16,6 +16,8 @@ python -m unittest discover -s tests -v
 python -m audit.probe
 specmake impact SRC-01
 specmake explain GAP-01
+specmake agents check
+specmake verify
 specmake check
 ```
 
@@ -42,3 +44,8 @@ specmake github preview
 ```
 
 These commands work offline. For a live comparison, run `specmake github reconcile` with an authenticated GitHub CLI. It reads the tracker without posting anything. Preserve the existing issues when their titles change. Closing one does not authorize a policy change. Record decisions and tests in Git using the [resolution workflow](https://github.com/habbler/SpecMake/blob/main/ISSUES.md).
+
+
+## Verification scope
+
+SpecMake 0.4 installs portable agent workflows separately from AGENTS.md. The unit validator explicitly covers TEST-01 and its upstream source. The diagnostic probe remains separate because its six discrepancies are open decisions. A passing validator records the legacy suite's actual scope. It must not be used to approve PROP-01. Use `specmake verify --affected` after a change and `specmake agents sync` after framework updates.

@@ -1,0 +1,17 @@
+{
+  "specmake-architecture-review": "30e8b1f7381f64bf03cd1e94fd9e3db5881f67ef1e4d25b3a7e8c3b1174d338f",
+  "specmake-design": "8065cc5e5cb2f330417670327cde4fcbe84fe7345e516c7ed0bf7e52ae342354",
+  "specmake-formalize": "5ae79c57ad9b04592cb09a99b222f46b5b6ec228e6007d7de3bdb484edbaa4ee",
+  "specmake-generate-tests": "d152d1d451398d4099ba4dd40a8c11153f9d4ce53d427f7dc67ac34372ac173d",
+  "specmake-impact-analysis": "0314adf50007a7e41b72a52c485fe41e2d75f81c6295b312f8299405ec6c22c3",
+  "specmake-implement": "56c2081ad38dcf235b5b808015aefeb09387bb4f9d4d141ce9ca6612cd747780",
+  "specmake-maintain-traceability": "5735bb0f767784764aaf51af56c356e8b6290ff75360c4dce226d0d6aed4ea53",
+  "specmake-manage-target": "c66b3293f811f27a7711da8ccdfb8cd2c5cbe893d7f80af024fd1cdca66cadfe",
+  "specmake-prepare-pull-request": "bf07e7e08ba6fb8168cd776f6804dcdd5942615a7852d57618bdbf7353d1ebfc",
+  "specmake-reconcile-issues": "dc7977ed02d44a26c8a005a2c55a6162fe1bf8d78560689fcc92504d53f90d20",
+  "specmake-request-decision": "c7e3fd72beeee596dba6b890b3c15a8528bc4c3472958ae65444081dedab43ed",
+  "specmake-resolve-issue": "27bccf0d5bc0fa3afae5ac29f3e37dea4be35b018f6d3733944465955cd49aab",
+  "specmake-specify": "8bb771b45b148e0f6de177185919912fdec49f3c1bd0d73d0f5501eeae2755da",
+  "specmake-triage-issue": "e11c2344d6a8332b546b9616b8f5e6af14ad091d1f5ea65b470284a5154b2cbd",
+  "specmake-verify": "fc6b6704f946876d65ddf49827b4dbaf4e8a48ff537e8947f4e18d74e49fc037"
+}

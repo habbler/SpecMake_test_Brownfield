@@ -14,3 +14,15 @@ PROBE-01 = "audit/probe.py"
 
 [github]
 repository = "habbler/SpecMake_test_Brownfield"
+
+[agents]
+language = "python"
+guidance = "AGENTS.md"
+
+[validators.unit]
+kind = "test"
+command = ["{python}", "-m", "unittest", "discover", "-s", "tests", "-v"]
+subjects = ["TEST-01"]
+inputs = ["src/**/*.py", "tests/**/*.py"]
+timeout = 60
+version = "1"

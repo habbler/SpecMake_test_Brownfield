@@ -1,0 +1,32 @@
+{
+  "unit": {
+    "artifacts": [
+      "SRC-01",
+      "TEST-01"
+    ],
+    "exit_code": 0,
+    "inputs": "f29c12365ab29922c7be8fbb3f58d61e197df291926b5eb1f626217057e52824",
+    "result": "passed",
+    "validator": {
+      "command": [
+        "{python}",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "inputs": [
+        "src/**/*.py",
+        "tests/**/*.py"
+      ],
+      "kind": "test",
+      "subjects": [
+        "TEST-01"
+      ],
+      "timeout": 60,
+      "version": "1"
+    }
+  }
+}
