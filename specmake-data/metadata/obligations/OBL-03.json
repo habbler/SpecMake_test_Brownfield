@@ -1,0 +1,24 @@
+{
+  "title": "Decide whether an empty journal entry is valid",
+  "kind": "decision",
+  "question": "The original documentation does not define the empty case. Should a batch with no postings be rejected or accepted as a no-op? State the expected outcome separately from the balance rule.",
+  "cases": {
+    "empty": "Two empty lists pass the current check."
+  },
+  "links": {
+    "questions": [
+      "PROP-01"
+    ],
+    "observed_in": [
+      "SRC-01"
+    ],
+    "evidence": [
+      "PROBE-01",
+      "GAP-01"
+    ]
+  },
+  "targets": [
+    "python"
+  ],
+  "escalate": true
+}

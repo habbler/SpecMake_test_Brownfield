@@ -1,0 +1,25 @@
+{
+  "title": "Decide which Python amount types the importer accepts",
+  "kind": "decision",
+  "question": "The original README calls for positive integer cents. Should the interface reject booleans and integral floats, or normalize either before validation? Specify the expected result for each case.",
+  "cases": {
+    "boolean": "[True] against [1] passes.",
+    "float": "[1.0] against [1] passes."
+  },
+  "links": {
+    "questions": [
+      "PROP-01"
+    ],
+    "observed_in": [
+      "SRC-01"
+    ],
+    "evidence": [
+      "PROBE-01",
+      "GAP-01"
+    ]
+  },
+  "targets": [
+    "python"
+  ],
+  "escalate": true
+}

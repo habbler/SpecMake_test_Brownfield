@@ -7,7 +7,7 @@
     }
   },
   "inventory": {
-    "sha256": "8dd962bb4e02b971e5bf288217b2f614b3b0dea07dbeeab19adbe90ac22ad950",
+    "sha256": "9690a1de72bedae6f3aee759a7b23c4d7df84f866fabf459a731d3eb212e7ec8",
     "target": {
       "format": "json",
       "output": "inventory.json"

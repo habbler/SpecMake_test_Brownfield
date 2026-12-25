@@ -1,1 +1,1 @@
-specmake @ git+https://github.com/habbler/SpecMake.git@97c076b87cac386b82b6bad579841875966d0e38
+specmake @ git+https://github.com/habbler/SpecMake.git@8e595a07e44d7164da0d1d21e01bb668c1973c59

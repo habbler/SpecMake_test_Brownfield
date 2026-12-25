@@ -11,3 +11,6 @@ DOC-01 = "README.md"
 SRC-01 = "src/ledger.py"
 TEST-01 = "tests/test_import.py"
 PROBE-01 = "audit/probe.py"
+
+[github]
+repository = "habbler/SpecMake_test_Brownfield"

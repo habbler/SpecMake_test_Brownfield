@@ -1,0 +1,26 @@
+{
+  "title": "Decide whether imported entries must balance exactly",
+  "kind": "decision",
+  "question": "The original README requires exact balance. The synthetic importer accepts a one-cent debit excess and an unlimited credit excess. Should both sides match exactly, or should a symmetric tolerance apply? If a tolerance applies, specify its inclusive limit in cents.",
+  "cases": {
+    "one-over": "101 debit against 100 credit passes.",
+    "one-under": "99 debit against 100 credit passes.",
+    "large-excess": "1 debit against 100 credit passes, while reversing the sides fails."
+  },
+  "links": {
+    "questions": [
+      "PROP-01"
+    ],
+    "observed_in": [
+      "SRC-01"
+    ],
+    "evidence": [
+      "PROBE-01",
+      "GAP-01"
+    ]
+  },
+  "targets": [
+    "python"
+  ],
+  "escalate": true
+}
