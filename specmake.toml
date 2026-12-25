@@ -1,0 +1,13 @@
+[project]
+name = "Brownfield ledger"
+schema = 1
+workspace = "specmake-data"
+
+[sources]
+sections = ["specmake-data/specifications/**/*.md"]
+
+[files]
+DOC-01 = "README.md"
+SRC-01 = "src/ledger.py"
+TEST-01 = "tests/test_import.py"
+PROBE-01 = "audit/probe.py"

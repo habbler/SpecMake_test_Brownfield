@@ -1,0 +1,93 @@
+[
+  {
+    "depends": [],
+    "digest": "24d2841d96812afd3d2cd64006442ab7a55f0d77534e000962bc98975d4c4653",
+    "id": "DOC-01",
+    "path": "README.md",
+    "title": "README.md"
+  },
+  {
+    "depends": [
+      "OBS-03",
+      "PROBE-01"
+    ],
+    "digest": "8b49dcaba4bc6603231d1b4563d7f88e456a613fb4ccbba53405806eb1a61006",
+    "id": "GAP-01",
+    "path": "specmake-data/specifications/findings.md",
+    "title": "Open discrepancies"
+  },
+  {
+    "depends": [
+      "OBS-01",
+      "OBS-02"
+    ],
+    "digest": "572cddeb6054aee76d4b591ff4a032ad63c2bdbc9c75b7407581f19ef9dc90fb",
+    "id": "INF-01",
+    "path": "specmake-data/specifications/findings.md",
+    "title": "Possible tolerance"
+  },
+  {
+    "depends": [
+      "DOC-01"
+    ],
+    "digest": "4ceb003c58d61b379dfc7e95269821a723fb31cc322b8b37c535e42739e4a85e",
+    "id": "OBS-01",
+    "path": "specmake-data/specifications/findings.md",
+    "title": "Original documentation"
+  },
+  {
+    "depends": [
+      "SRC-01"
+    ],
+    "digest": "1325c0cbdcb74bede78a93ad65232b42ef4681a58744b9aa1d203c725c93b022",
+    "id": "OBS-02",
+    "path": "specmake-data/specifications/findings.md",
+    "title": "Actual comparison"
+  },
+  {
+    "depends": [
+      "OBS-02",
+      "TEST-01"
+    ],
+    "digest": "a020b2323c850d6c949f669875d971cee2ac69bda08370ff8d743ddedfe5dd46",
+    "id": "OBS-03",
+    "path": "specmake-data/specifications/findings.md",
+    "title": "Coverage gap"
+  },
+  {
+    "depends": [
+      "PROP-01",
+      "SRC-01"
+    ],
+    "digest": "36aa3c88b6d783eaf7974c535e48239709ed70c171255afb4dc5ca86e6c0fd60",
+    "id": "PROBE-01",
+    "path": "audit/probe.py",
+    "title": "probe.py"
+  },
+  {
+    "depends": [
+      "INF-01",
+      "OBS-01"
+    ],
+    "digest": "bef2b5247e2028c6a79130bb69a7eb55a63bf98b2b5847ff322514156b4830aa",
+    "id": "PROP-01",
+    "path": "specmake-data/specifications/findings.md",
+    "title": "Candidate policy for review"
+  },
+  {
+    "depends": [],
+    "digest": "608bb0817d2a01bda3adf661187d6012061df48121611ff2db6ac7748b9aeefc",
+    "id": "SRC-01",
+    "path": "src/ledger.py",
+    "title": "ledger.py"
+  },
+  {
+    "depends": [
+      "SRC-01"
+    ],
+    "digest": "c34650c7cec2b960c0c27c17bb8826d8f4bad47ee916af613cfba544464750e7",
+    "id": "TEST-01",
+    "path": "tests/test_import.py",
+    "title": "test_import.py"
+  }
+]
